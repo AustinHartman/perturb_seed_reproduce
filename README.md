@@ -13,6 +13,7 @@ This repository contains scripts and data to reproduce figures from the preprint
 
 - 📄 [Read the preprint](https://www.biorxiv.org)
 - 🔧 [GitHub repository for off-target candidate generation](https://github.com/AustinHartman/perturb_seed)
+- 🌐 [Web-app to query guides for seed alignments near transcription start sites](https://crispr-seed-finder.vercel.app/)
 
 ## Data & Contact
 
