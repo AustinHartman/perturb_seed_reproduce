@@ -11,7 +11,7 @@ This repository contains scripts and data to reproduce figures from the preprint
 
 ## Resources
 
-- 📄 [Read the preprint](https://www.biorxiv.org)
+- 📄 [Read the preprint](https://www.biorxiv.org/content/10.64898/2026.03.27.714658v2)
 - 🔧 [GitHub repository for off-target candidate generation](https://github.com/AustinHartman/perturb_seed)
 - 🌐 [Web-app to query guides for seed alignments near transcription start sites](https://crispr-seed-finder.vercel.app/)
 
