@@ -9,6 +9,21 @@ This repository contains scripts and data to reproduce figures from the preprint
 - **`scripts/`** — Jupyter notebooks organized by associated figure
 - **`data/`** — Gzipped outputs for analyzed GWPS datasets and Excel sheets with CRISPR screen results used in Extended Data Figure 4
 
+## Installation
+
+Clone the repository and create the conda environment from the provided `environment.yml`:
+
+```bash
+git clone https://github.com/AustinHartman/perturb_seed_reproduce.git
+cd perturb_seed_reproduce
+
+# Create and activate the conda environment
+conda env create -f environment.yml
+conda activate vcp
+```
+
+All analyses were performed on a GCP machine with 256 GB of memory and 32 CPUs.
+
 ## Resources
 
 - 📄 [Read the preprint](https://www.biorxiv.org/content/10.64898/2026.03.27.714658v2)
