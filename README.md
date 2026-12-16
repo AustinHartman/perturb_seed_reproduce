@@ -22,6 +22,8 @@ conda env create -f environment.yml
 conda activate vcp
 ```
 
+For regenerating the plots in extended data figure 1 and extended data figure 6, DESeq2 is required. R version 4.5.0 and DESeq2 version 1.50.2 were used.
+
 All analyses were performed on a GCP machine with 256 GB of memory and 32 CPUs.
 
 ## Resources
